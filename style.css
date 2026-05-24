@@ -1,0 +1,358 @@
+body {
+
+    margin: 0;
+    padding: 0;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background-color: #ffd6e7;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CONTAINER */
+
+.container {
+
+    text-align: center;
+
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* TEXTO */
+
+#texto {
+
+    font-size: 55px;
+
+    color: #c2185b;
+
+    margin-bottom: 30px;
+}
+
+/* BOTÕES */
+
+button {
+
+    padding: 15px 35px;
+
+    font-size: 22px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    margin: 10px;
+}
+
+#sim {
+
+    background-color: #2ecc71;
+
+    color: white;
+}
+
+#sim:hover {
+
+    transform: scale(1.08);
+}
+
+#nao {
+
+    background-color: #e53935;
+
+    color: white;
+
+    position: relative;
+}
+
+/* MENSAGEM */
+
+#mensagem {
+
+    margin-top: 25px;
+
+    font-size: 24px;
+
+    color: #8e244d;
+
+    font-weight: bold;
+
+    min-height: 30px;
+}
+
+/* EMOJIS */
+
+.emoji {
+
+    position: fixed;
+
+    top: -50px;
+
+    font-size: 30px;
+
+    animation: cair linear forwards;
+
+    pointer-events: none;
+}
+
+@keyframes cair {
+
+    to {
+
+        transform: translateY(110vh);
+    }
+}
+
+/* =========================
+MURAL
+========================= */
+
+#mural {
+
+    display: none;
+
+    position: relative;
+
+    width: 800px;
+
+    height: 950px;
+
+    margin: 0 auto;
+
+    animation: aparecer 1.5s ease;
+}
+
+/* FOTOS */
+
+.foto {
+
+    position: absolute;
+
+    object-fit: cover;
+
+    border: 4px solid #111;
+
+    border-radius: 4px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+.foto:hover {
+
+    transform: scale(1.03);
+}
+
+/* =========================
+PEQUENAS
+========================= */
+
+.p1, .p2, .p3,
+.p4, .p5, .p6,
+.p7, .p8, .p9,
+.p10, .p11 {
+
+    width: 85px;
+
+    height: 85px;
+}
+
+/* =========================
+GRANDES
+========================= */
+
+.p12, .p13,
+.p14, .p15 {
+
+    width: 180px;
+
+    height: 180px;
+}
+
+/* =========================
+POSIÇÕES
+EDITA AQUI
+========================= */
+
+.p1 {
+
+    top: 60px;
+    left: 185px;
+}
+
+.p2 {
+
+    top: 60px;
+    left: 280px;
+}
+
+.p3 {
+
+    top: 160px;
+    left: 90px;
+}
+
+.p4 {
+
+    top: 255px;
+    left: 90px;
+}
+
+.p5 {
+
+    top: 158px;
+    left: 375px;
+}
+
+.p6 {
+
+    top: 253px;
+    left: 375px;
+}
+
+.p7 {
+
+    top: 160px;
+    left: 660px;
+}
+
+.p8 {
+
+    top: 254px;
+    left: 660px;
+}
+
+.p9 {
+
+    top: 350px;
+    left: 185px;
+}
+
+.p10 {
+
+    top: 545px;
+    left: 369px;
+}
+
+.p11 {
+
+    top: 440px;
+    left: 470px;
+}
+
+/* GRANDES */
+
+.p12 {
+
+    top: 158px;
+    left: 185px;
+}
+
+.p13 {
+
+    top: 60px;
+    left: 470px;
+}
+
+.p14 {
+
+    top: 352px;
+    left: 280px;
+}
+
+.p15 {
+
+    top: 250px;
+    left: 470px;
+}
+
+/* BATIMENTO */
+
+#batimento {
+
+    position: absolute;
+
+    width: 260px;
+
+    bottom: 40px;
+
+    left: 270px;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.7);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+    }
+}
+
+/* =========================
+RESPONSIVO CELULAR
+========================= */
+
+@media (max-width: 900px) {
+
+    #mural {
+
+        transform: scale(0.75);
+
+        transform-origin: top center;
+
+        height: 750px;
+    }
+
+    #texto {
+
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #mural {
+
+        transform: scale(0.55);
+
+        transform-origin: top center;
+
+        height: 550px;
+    }
+
+    button {
+
+        font-size: 18px;
+
+        padding: 12px 24px;
+    }
+
+    #texto {
+
+        font-size: 30px;
+    }
+}
